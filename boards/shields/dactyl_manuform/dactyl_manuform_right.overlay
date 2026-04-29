@@ -1,0 +1,31 @@
+#include "dactyl_manuform.dtsi"
+
+/*
+ * Right half GPIO wiring — update these pins once the right half is wired.
+ * The right half uses the same matrix layout as the left.
+ * Confirm diode orientation matches the left half before flashing.
+ */
+/ {
+    kscan0: kscan_0 {
+        compatible = "zmk,kscan-gpio-matrix";
+        label = "KSCAN";
+        diode-direction = "col2row";
+
+        row-gpios
+            = <&gpio0 2  (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>  /* TODO: right row 0 */
+            , <&gpio1 15 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>  /* TODO: right row 1 */
+            , <&gpio1 13 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>  /* TODO: right row 2 */
+            , <&gpio1 11 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>  /* TODO: right row 3 (thumb top) */
+            , <&gpio0 10 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>  /* TODO: right row 4 (thumb bot) */
+            ;
+
+        col-gpios
+            = <&gpio0 22 GPIO_ACTIVE_HIGH>  /* TODO: right col 0 */
+            , <&gpio0 24 GPIO_ACTIVE_HIGH>  /* TODO: right col 1 */
+            , <&gpio1 0  GPIO_ACTIVE_HIGH>  /* TODO: right col 2 */
+            , <&gpio0 11 GPIO_ACTIVE_HIGH>  /* TODO: right col 3 */
+            , <&gpio1 4  GPIO_ACTIVE_HIGH>  /* TODO: right col 4 */
+            , <&gpio1 6  GPIO_ACTIVE_HIGH>  /* TODO: right col 5 */
+            ;
+    };
+};

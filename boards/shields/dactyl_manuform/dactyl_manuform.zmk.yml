@@ -1,0 +1,11 @@
+file_format: "1"
+id: dactyl_manuform
+name: Dactyl Manuform
+type: shield
+url: ""
+features:
+  - keys
+  - bluetooth
+siblings:
+  - dactyl_manuform_left
+  - dactyl_manuform_right
