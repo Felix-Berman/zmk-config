@@ -23,9 +23,9 @@
                 &kp A     &kp S     &kp D     &kp F     &kp G
                 &kp Z     &kp X     &kp C     &kp V     &kp B
                 /* ---- Left thumb top (5 keys) ---- */
-                &kp N1    &kp N2    &kp TAB   &kp SPACE &kp LSHFT
+                &kp N1    &kp N2    &kp N3   &kp N4 &kp N5
                 /* ---- Left thumb bottom (2 keys) ---- */
-                &kp BSPC  &kp RET
+                &kp N6  &kp N7
 
                 /* ---- Right alpha ---- */
                 &kp Y     &kp U     &kp I     &kp O     &kp P
